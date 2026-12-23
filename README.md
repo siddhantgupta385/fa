@@ -35,14 +35,16 @@ fa/
 └── README.md           # This file
 ```
 
-## 🌐 Deployment Options
+## 🌐 Deployment
 
-### 1. GitHub Pages (Free)
-1. Create a new GitHub repository
-2. Upload these files
-3. Go to Settings → Pages
-4. Select "Deploy from a branch" → main branch
-5. Your site will be live at `https://yourusername.github.io/repository-name`
+Live domain: **https://codecrafterz.com** (see `CNAME`).
+
+### GitHub Pages (current)
+1. Repo Settings → Pages → Deploy from branch `main` / root
+2. Custom domain: `codecrafterz.com`, Enforce HTTPS
+3. GoDaddy DNS: apex `A` records to GitHub Pages IPs
+   (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153)
+   and `www` CNAME to `siddhantgupta385.github.io`
 
 ### 2. Netlify (Free)
 1. Go to [netlify.com](https://netlify.com)
