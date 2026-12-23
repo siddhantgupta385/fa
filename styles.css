@@ -91,3 +91,8 @@ footer a:hover{color:var(--accent)}
  .logo-chip img{width:29px;height:29px}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.hero-logo{display:flex;flex-direction:column;align-items:center;gap:16px;margin:0}
+.hero-logo-chip{background:#0f2040;border-radius:28px;padding:36px;display:flex;align-items:center;justify-content:center;width:min(320px,80vw);aspect-ratio:1/1}
+.hero-logo-chip img{width:85%;height:auto;object-fit:contain}
+.hero-logo figcaption{color:#64748b;font-size:.95rem;text-align:center}
+.platform-logo{width:28px;height:28px;object-fit:contain;vertical-align:-6px;margin-right:8px;border-radius:6px}
