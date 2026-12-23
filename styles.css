@@ -96,3 +96,9 @@ footer a:hover{color:var(--accent)}
 .hero-logo-chip img{width:85%;height:auto;object-fit:contain}
 .hero-logo figcaption{color:#64748b;font-size:.95rem;text-align:center}
 .platform-logo{width:28px;height:28px;object-fit:contain;vertical-align:-6px;margin-right:8px;border-radius:6px}
+.project-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0 8px}
+.project-tools input{flex:1 1 220px;min-height:44px;padding:10px 14px;border:1px solid #d7dee8;border-radius:10px;font:inherit;background:#fff;color:#14213d}
+.filter-btns{display:flex;gap:8px;flex-wrap:wrap}
+.filter-btns button{min-height:44px;padding:8px 16px;border:1px solid #d7dee8;border-radius:999px;background:#fff;color:#14213d;cursor:pointer;font:inherit}
+.filter-btns button.active{background:#14213d;color:#fff;border-color:#14213d}
+.project[hidden]{display:none!important}
